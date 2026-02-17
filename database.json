@@ -1,0 +1,33 @@
+{
+    "users": [
+        {
+            "id": "1",
+            "username": "admin",
+            "password": "123"
+        }
+    ],
+    "schedules": [
+        {
+            "id": "101",
+            "user_id": "1",
+            "course_name": "Matematika Diskrit",
+            "day": "Senin",
+            "start_time": "08:00",
+            "end_time": "10:00",
+            "room": "302",
+            "lecturer": "Dr. Sarah",
+            "type": "Wajib"
+        },
+        {
+            "id": "102",
+            "user_id": "1",
+            "course_name": "Pemrograman Web",
+            "day": "Senin",
+            "start_time": "10:30",
+            "end_time": "12:30",
+            "room": "Lab Komputer 01",
+            "lecturer": "Bpk. Rizky Ramadhan",
+            "type": "Pilihan"
+        }
+    ]
+}
