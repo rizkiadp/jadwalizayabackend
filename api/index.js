@@ -12,7 +12,9 @@ app.use(express.json());
 
 // Routes
 app.get('/', (req, res) => {
-    res.send('Jadwal Kuliah API (SQLite) is running!');
+    const hasUrl = !!process.env.SUPABASE_URL;
+    const hasKey = !!process.env.SUPABASE_KEY;
+    res.send(`Jadwal Kuliah API is running! Env Check: URL=${hasUrl}, KEY=${hasKey}`);
 });
 
 // --- Auth Routes ---
